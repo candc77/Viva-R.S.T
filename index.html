@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viva Rapid Structural Technologies | Viva R.S.T</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    /* small modal fade */
+    .modal-enter { opacity: 0; transform: translateY(8px); }
+    .modal-enter-active { opacity: 1; transform: translateY(0); transition: all .22s ease-out; }
+    .modal-leave { opacity: 1; }
+    .modal-leave-active { opacity: 0; transition: opacity .15s ease-in; }
+  </style>
+</head>
+<body class="font-sans text-gray-900 bg-white">
+
+  <!-- NAVBAR (fixed) -->
+  <header class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur z-50 shadow">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="Viva Rapid Structural Technologies logo" class="h-10 w-auto">
+        <div>
+          <span class="text-lg font-bold">Viva R.S.T</span>
+          <div class="text-xs text-gray-500 -mt-1">Viva Rapid Structural Technologies</div>
+        </div>
+      </div>
+
+      <!-- desktop nav -->
+      <nav class="hidden md:flex items-center gap-6 text-gray-700">
+        <a href="#about" class="hover:text-black">About</a>
+        <a href="#services" class="hover:text-black">Services</a>
+        <a href="#portfolio" class="hover:text-black">Portfolio</a>
+        <a href="#process" class="hover:text-black">Process</a>
+        <a href="#blog" class="hover:text-black">Blog</a>
+        <a href="#contact" class="hover:text-black">Contact</a>
+        <!-- WhatsApp quick CTA -->
+        <a id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+           class="ml-2 inline-flex items-center gap-2 bg-emerald-600 text-white px-3 py-2 rounded-lg text-sm shadow-sm hover:bg-emerald-700">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <path d="M21 11.5A9.5 9.5 0 1 0 11.5 21L7 22l1.1-4.5A9.5 9.5 0 0 0 21 11.5z" fill="currentColor"></path>
+          </svg>
+          WhatsApp
+        </a>
+      </nav>
+
+      <!-- mobile hamburger -->
+      <button id="mobileToggle" class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t">
+      <div class="px-6 pb-4 space-y-3">
+        <a href="#about" class="block py-2">About</a>
+        <a href="#services" class="block py-2">Services</a>
+        <a href="#portfolio" class="block py-2">Portfolio</a>
+        <a href="#process" class="block py-2">Process</a>
+        <a href="#blog" class="block py-2">Blog</a>
+        <a href="#contact" class="block py-2">Contact</a>
+        <a id="whatsapp-link-mobile" href="#" target="_blank" rel="noopener noreferrer" class="block py-2 text-emerald-600 font-semibold">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="h-screen flex items-center justify-center text-center px-6" style="background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.315), rgba(255, 255, 255, 0.849)), url('logo.png'); background-size: cover; background-position:center">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Viva Rapid Structural Technologies</h1>
+      <p class="text-lg md:text-xl text-gray-700 mb-8">Design. Nature. Legacy.</p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <a id="whatsapp-link-hero" href="#" class="inline-flex items-center gap-3 bg-emerald-600 text-white px-5 py-3 rounded-lg font-medium shadow hover:bg-emerald-700" target="_blank" rel="noopener noreferrer">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M21 11.5A9.5 9.5 0 1 0 11.5 21L7 22l1.1-4.5A9.5 9.5 0 0 0 21 11.5z" fill="currentColor"/></svg>
+          Contact on WhatsApp
+        </a>
+        <a href="#services" class="inline-flex items-center justify-center px-5 py-3 border rounded-lg text-sm font-medium hover:bg-gray-100">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="pt-24">
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl font-bold mb-4">About Viva Rapid Structural Technologies</h2>
+          <p class="text-gray-700 leading-relaxed">At Viva Rapid Structural Technologies (Viva R.S.T), we blend architectural creativity, structural engineering excellence and landscape sensitivity to craft spaces that last. We focus on sustainable, efficient and beautiful solutions across residential, commercial and public projects.</p>
+        </div>
+        <img src="about.jpg" alt="about image" class="rounded-xl shadow-lg" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SERVICES (interactive) -->
+    <section id="services" class="bg-gray-50 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-10">Our Services</h2>
+
+        <!-- service grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- card (click to open modal) -->
+          <div class="relative h-64 rounded-xl overflow-hidden shadow-lg cursor-pointer service-card"
+               data-title="Architecture"
+               data-desc="Conceptual and detailed architectural design focusing on form, function and user experience."
+               data-image="architecture.jpg">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('architecture.jpg')"></div>
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full text-white px-4">
+              <div class="text-4xl mb-2">🏛️</div>
+              <h3 class="text-xl font-semibold">Architecture</h3>
+              <p class="mt-2 text-sm text-center max-w-xs">Innovative and context-sensitive building design.</p>
+            </div>
+          </div>
+
+          <div class="relative h-64 rounded-xl overflow-hidden shadow-lg cursor-pointer service-card"
+               data-title="Structural Engineering"
+               data-desc="Rapid, safe and efficient structural engineering solutions using modern analysis and construction methods."
+               data-image="structural engeneering.jpeg">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('structural engeneering.jpeg')"></div>
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full text-white px-4">
+              <div class="text-4xl mb-2">🛠️</div>
+              <h3 class="text-xl font-semibold">Structural Engineering</h3>
+              <p class="mt-2 text-sm text-center max-w-xs">Safe, optimized structural systems and detailing.</p>
+            </div>
+          </div>
+
+          <div class="relative h-64 rounded-xl overflow-hidden shadow-lg cursor-pointer service-card"
+               data-title="Landscaping"
+               data-desc="Design of sustainable outdoor environments that support biodiversity and improve wellbeing."
+               data-image="landscape.jpeg">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('landscape.jpeg')"></div>
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full text-white px-4">
+              <div class="text-4xl mb-2">🌿</div>
+              <h3 class="text-xl font-semibold">Landscaping</h3>
+              <p class="mt-2 text-sm text-center max-w-xs">Beautiful, resilient outdoor spaces that connect people to nature.</p>
+            </div>
+          </div>
+
+          <div class="relative h-64 rounded-xl overflow-hidden shadow-lg cursor-pointer service-card"
+               data-title="Interior Design"
+               data-desc="Human-centred interior design delivering comfort, function and aesthetic clarity."
+               data-image="interior.jpeg">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('interior.jpeg')"></div>
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full text-white px-4">
+              <div class="text-4xl mb-2">🛋️</div>
+              <h3 class="text-xl font-semibold">Interior Design</h3>
+              <p class="mt-2 text-sm text-center max-w-xs">Elegant, efficient interior solutions tailored to users.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-sm text-gray-500 mt-6 text-center">Tap any service to learn more.</p>
+      </div>
+    </section>
+
+    <!-- SERVICE MODAL -->
+    <div id="serviceModal" class="fixed inset-0 hidden z-50 items-center justify-center">
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative max-w-3xl w-full mx-4 md:mx-0 bg-white rounded-xl overflow-hidden shadow-lg">
+        <button id="modalClose" class="absolute right-4 top-4 p-2 rounded-full bg-white/80 hover:bg-white">
+          <svg class="w-5 h-5 text-gray-700" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+
+        <div id="modalImage" class="h-56 bg-cover bg-center"></div>
+
+        <div class="p-6">
+          <h3 id="modalTitle" class="text-2xl font-bold mb-3"></h3>
+          <p id="modalDesc" class="text-gray-700 mb-4"></p>
+          <div class="flex gap-3">
+            <a id="modalWhats" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700">
+              Message us on WhatsApp
+            </a>
+            <button id="modalCloseBtn" class="px-4 py-2 border rounded-lg hover:bg-gray-50">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold mb-8 text-center">Portfolio Highlights</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="relative h-64 rounded-lg overflow-hidden shadow" style="background-image:url('https://picsum.photos/800/600?project1'); background-size:cover; background-position:center">
+          <div class="absolute inset-0 bg-black/25"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <h4 class="font-semibold">Project Alpha</h4>
+            <p class="text-sm">Residential • 2024</p>
+          </div>
+        </div>
+        <div class="relative h-64 rounded-lg overflow-hidden shadow" style="background-image:url('https://picsum.photos/800/600?project2'); background-size:cover; background-position:center">
+          <div class="absolute inset-0 bg-black/25"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <h4 class="font-semibold">Urban Renewal</h4>
+            <p class="text-sm">Masterplan • 2023</p>
+          </div>
+        </div>
+        <div class="relative h-64 rounded-lg overflow-hidden shadow" style="background-image:url('https://picsum.photos/800/600?project3'); background-size:cover; background-position:center">
+          <div class="absolute inset-0 bg-black/25"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <h4 class="font-semibold">Green Courtyard</h4>
+            <p class="text-sm">Landscape • 2022</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="bg-gray-50 py-16">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-8">Our Process</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-lg shadow">
+            <h4 class="font-semibold mb-2">1. Concept</h4>
+            <p class="text-gray-600">Ideation, site analysis and feasibility.</p>
+          </div>
+          <div class="p-6 bg-white9i rounded-lg shadow">
+            <h4 class="font-semibold mb-2">2. Design</h4>
+            <p class="text-gray-600">Detailed architecture and structural design.</p>
+          </div>
+          <div class="p-6 bg-white rounded-lg shadow">
+            <h4 class="font-semibold mb-2">3. Build</h4>
+            <p class="text-gray-600">Delivery, oversight and commissioning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold mb-8 text-center">Insights & News</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold mb-2">Designing with Nature</h4>
+          <p class="text-gray-600 text-sm">How landscape-first design improves livability.</p>
+        </article>
+        <article class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold mb-2">Structural Efficiency</h4>
+          <p class="text-gray-600 text-sm">Optimising materials for cost and performance.</p>
+        </article>
+        <article class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold mb-2">Urban Resilience</h4>
+          <p class="text-gray-600 text-sm">Planning cities for a changing climate.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-4">Let’s talk about your project</h2>
+        <p class="text-gray-700 mb-6">Fastest way to reach us is via WhatsApp. Click the button and start the chat</p>
+        <a id="whatsapp-cta" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-emerald-600 text-white px-6 py-3 rounded-lg shadow hover:bg-emerald-700">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M21 11.5A9.5 9.5 0 1 0 11.5 21L7 22l1.1-4.5A9.5 9.5 0 0 0 21 11.5z" fill="currentColor"/></svg>
+          WhatsApp: <span id="whats-number-display" class="font-medium ml-1">+234 000 000 0000</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-gray-300 py-8 mt-8">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <div class="mb-2">© <span id="year"></span> Viva Rapid Structural Technologies (Viva R.S.T)</div>
+      <div class="text-sm text-gray-500">All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    /* -----------------------
+       IMPORTANT:
+       Replace the 'whatsappNumber' value below with your WhatsApp number
+       in international format WITHOUT plus or spaces.
+       Example for Nigeria: "2348012345678"
+       ----------------------- */
+    const whatsappNumber = "2348189244688"; // <-- replace this with your number
+    const whatsappText = encodeURIComponent("Hello Viva R.S.T, I would like to inquire about a project.");
+
+    // set top navbar & hero & contact links
+    const waLinks = [
+      document.getElementById('whatsapp-link'),
+      document.getElementById('whatsapp-link-mobile'),
+      document.getElementById('whatsapp-link-hero'),
+      document.getElementById('whatsapp-cta'),
+      document.getElementById('modalWhats')
+    ].filter(Boolean);
+
+    waLinks.forEach(el => {
+      el.href = `https://wa.me/${whatsappNumber}?text=${whatsappText}`;
+    });
+
+    // display formatted number (simple format)
+    document.getElementById('whats-number-display').textContent = formatNumberDisplay(whatsappNumber);
+
+    function formatNumberDisplay(num) {
+      // Very simple display formatter: add + and chunking for readability
+      if(!num) return "+234 000 000 0000";
+      return "+" + num.replace(/(\d{3})(\d{3})(\d{4})$/, "$1 $2 $3");
+    }
+
+    // Mobile menu toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileToggle?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Service card -> modal logic
+    const serviceCards = document.querySelectorAll('.service-card');
+    const modal = document.getElementById('serviceModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalImage = document.getElementById('modalImage');
+    const modalClose = document.getElementById('modalClose');
+    const modalCloseBtn = document.getElementById('modalCloseBtn');
+    const modalWhats = document.getElementById('modalWhats');
+
+    serviceCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const title = card.dataset.title || "Service";
+        const desc = card.dataset.desc || "";
+        const image = card.dataset.image || "";
+
+        modalTitle.textContent = title;
+        modalDesc.textContent = desc;
+        modalImage.style.backgroundImage = `url('${image}')`;
+        modalWhats.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hello Viva R.S.T, I'd like more info about " + title)}`;
+
+        // show modal
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    // close handlers
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    modalClose?.addEventListener('click', closeModal);
+    modalCloseBtn?.addEventListener('click', closeModal);
+    // close when clicking outside the inner panel
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
